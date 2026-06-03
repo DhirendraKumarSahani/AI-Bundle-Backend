@@ -39,7 +39,16 @@ ${description}
 
 Recommend 3 complementary fitness products.
 
-Return ONLY a JSON array.
+Return ONLY valid JSON in this format:
+
+{
+  "products": [
+    "Product 1",
+    "Product 2",
+    "Product 3"
+  ],
+  "reason": "Short explanation why these products are recommended",
+}
 
 Example:
 [
@@ -53,12 +62,12 @@ Example:
       temperature: 0.3
     });
 
-    const recommendations =
+    const aiResponse =
       completion.choices[0].message.content;
 
     res.json({
       success: true,
-      recommendations
+      recommendations : aiResponse
     });
 
   } catch (error) {
