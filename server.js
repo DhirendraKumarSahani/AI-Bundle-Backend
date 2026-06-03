@@ -47,15 +47,19 @@ Return ONLY valid JSON in this format:
     "Product 2",
     "Product 3"
   ],
-  "reason": "Short explanation why these products are recommended",
+  "reason": "Short explanation why these products are recommended"
 }
 
 Example:
-[
-  "Whey Protein",
-  "Shaker Bottle",
-  "Peanut Butter"
-]
+
+{
+  "products": [
+    "Whey Protein",
+    "Shaker Bottle",
+    "Peanut Butter"
+  ],
+  "reason": "Creatine users often combine these products to improve strength, recovery and daily protein intake."
+}
           `
         }
       ],
